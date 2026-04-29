@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large training artifacts
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tif
+*.tiff
+
+# Workspace-local data
+data/
+
+# Notebook / IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/

@@ -1,0 +1,38 @@
+[
+  {
+    "region": "Ireland",
+    "target_tile": "E30N34",
+    "delta_rmse_vs_single": -0.04898858070373535,
+    "delta_rmse_t10_vs_single": -0.08144605159759521,
+    "delta_rmse_vs_baseline": -0.11797869205474854,
+    "delta_rmse_t10_vs_baseline": -0.19227540493011475,
+    "main_reading": "multi-tile APT best"
+  },
+  {
+    "region": "Ireland",
+    "target_tile": "E33N36",
+    "delta_rmse_vs_single": -0.05904710292816162,
+    "delta_rmse_t10_vs_single": -0.10674047470092773,
+    "delta_rmse_vs_baseline": -0.07590293884277344,
+    "delta_rmse_t10_vs_baseline": -0.09641385078430176,
+    "main_reading": "multi-tile APT best"
+  },
+  {
+    "region": "UK",
+    "target_tile": "E34N38",
+    "delta_rmse_vs_single": -0.02846705913543701,
+    "delta_rmse_t10_vs_single": -0.044116973876953125,
+    "delta_rmse_vs_baseline": 0.014464616775512695,
+    "delta_rmse_t10_vs_baseline": 0.008666515350341797,
+    "main_reading": "helps vs local, but AC-STGCN slightly better"
+  },
+  {
+    "region": "UK",
+    "target_tile": "E35N33",
+    "delta_rmse_vs_single": -0.043298959732055664,
+    "delta_rmse_t10_vs_single": -0.06834805011749268,
+    "delta_rmse_vs_baseline": -0.05523526668548584,
+    "delta_rmse_t10_vs_baseline": -0.1076284646987915,
+    "main_reading": "multi-tile APT best"
+  }
+]

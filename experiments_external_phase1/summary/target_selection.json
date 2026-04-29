@@ -1,0 +1,53 @@
+{
+  "Ireland": [
+    {
+      "tile": "E30N34",
+      "regional_pool_tiles": [
+        "E30N34",
+        "E31N34",
+        "E30N33",
+        "E30N35",
+        "E29N34",
+        "E31N35"
+      ],
+      "notes": "Ireland lowland / coastal-leaning candidate with strong coverage and a dense nearby pool."
+    },
+    {
+      "tile": "E33N36",
+      "regional_pool_tiles": [
+        "E33N36",
+        "E32N36",
+        "E33N35",
+        "E32N35",
+        "E32N37"
+      ],
+      "notes": "Ireland more northeasterly / less E32N34-like candidate with high coverage and an adequate pool."
+    }
+  ],
+  "UK": [
+    {
+      "tile": "E35N33",
+      "regional_pool_tiles": [
+        "E35N33",
+        "E35N32",
+        "E35N34",
+        "E34N33",
+        "E36N33",
+        "E34N32"
+      ],
+      "notes": "UK lower-latitude candidate with excellent coverage and a dense local pool."
+    },
+    {
+      "tile": "E34N38",
+      "regional_pool_tiles": [
+        "E34N38",
+        "E34N37",
+        "E34N39",
+        "E35N38",
+        "E33N38",
+        "E35N37"
+      ],
+      "notes": "UK higher-latitude / more complex cluster candidate with excellent coverage and many nearby tiles."
+    }
+  ]
+}

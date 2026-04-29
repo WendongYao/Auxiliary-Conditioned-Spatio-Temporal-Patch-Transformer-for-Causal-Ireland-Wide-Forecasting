@@ -1,0 +1,18 @@
+{
+  "main_text": {
+    "protocol_setting": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\protocol_setting_ireland_harmonized.png",
+    "horizon_rmse": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\horizon_rmse_mainline_baseline_enhancement.png",
+    "core_ablation": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\core_ablation_anchor_components.png",
+    "core_ablation_zoom": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\core_ablation_anchor_components_zoom.png",
+    "qualitative_two_cases": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\qualitative_e32n34_two_cases.png"
+  },
+  "appendix": {
+    "negative_branch_summary": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\negative_branch_summary_vs_anchor.png",
+    "qualitative_single_case": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\qualitative_e32n34_anchor_baseline_ensemble.png",
+    "per_sample_win_rate": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\per_sample_win_rate.png"
+  },
+  "supporting": {
+    "analysis_summary_json": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\closure_analysis_summary.json",
+    "analysis_summary_md": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\results\\closure_package\\analysis_summary.md"
+  }
+}

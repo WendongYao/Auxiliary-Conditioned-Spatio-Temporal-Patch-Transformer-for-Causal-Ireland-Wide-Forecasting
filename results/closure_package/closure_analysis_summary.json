@@ -1,0 +1,49 @@
+{
+  "sample_count": 12,
+  "per_sample_win_rate": {
+    "anchor_beats_ac_stgcn_count": 12,
+    "anchor_beats_ac_stgcn_rate": 1.0,
+    "ensemble_beats_anchor_count": 12,
+    "ensemble_beats_anchor_rate": 1.0
+  },
+  "qualitative_cases": {
+    "anchor_success_case": {
+      "sample_idx": 7,
+      "anchor_rmse": 1.5620938539505005,
+      "ac_stgcn_rmse": 1.644532322883606,
+      "ensemble_rmse": 1.559503197669983
+    },
+    "ensemble_calibration_case": {
+      "sample_idx": 3,
+      "anchor_rmse": 1.5696598291397095,
+      "ac_stgcn_rmse": 1.6109018325805664,
+      "ensemble_rmse": 1.5641038417816162
+    }
+  },
+  "compute_cost": {
+    "anchor": {
+      "param_count": 13846676,
+      "relative_inference_passes": 1,
+      "training_stages": 1,
+      "notes": "Single-model mainline."
+    },
+    "ac_stgcn": {
+      "param_count": 6622458,
+      "relative_inference_passes": 1,
+      "training_stages": 1,
+      "notes": "Strongest graph baseline under the harmonized 6ch+time_mask protocol."
+    },
+    "best_prediction_ensemble": {
+      "param_count": 27693352,
+      "relative_inference_passes": 2,
+      "training_stages": 2,
+      "notes": "Pairwise ensemble of joint anchor and lr2e-5 fine-tune."
+    },
+    "best_model_soup": {
+      "param_count": 13846676,
+      "relative_inference_passes": 1,
+      "training_stages": 2,
+      "notes": "Single-checkpoint soup built from anchor/fine-tune weights."
+    }
+  }
+}

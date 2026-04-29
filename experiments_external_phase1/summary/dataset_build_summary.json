@@ -1,0 +1,125 @@
+[
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E30N34\\single_tile_u_6ch",
+    "target_tile": "E30N34",
+    "dataset_mode": "single_tile",
+    "region": "Ireland",
+    "num_tiles": 1,
+    "train_samples": 222,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E30N34"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E30N34\\regional_multitile_u_6ch",
+    "target_tile": "E30N34",
+    "dataset_mode": "regional_multitile",
+    "region": "Ireland",
+    "num_tiles": 6,
+    "train_samples": 1332,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E30N34",
+      "E31N34",
+      "E30N33",
+      "E30N35",
+      "E29N34",
+      "E31N35"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E33N36\\single_tile_u_6ch",
+    "target_tile": "E33N36",
+    "dataset_mode": "single_tile",
+    "region": "Ireland",
+    "num_tiles": 1,
+    "train_samples": 222,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E33N36"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E33N36\\regional_multitile_u_6ch",
+    "target_tile": "E33N36",
+    "dataset_mode": "regional_multitile",
+    "region": "Ireland",
+    "num_tiles": 5,
+    "train_samples": 1110,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E33N36",
+      "E32N36",
+      "E33N35",
+      "E32N35",
+      "E32N37"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E35N33\\single_tile_u_6ch",
+    "target_tile": "E35N33",
+    "dataset_mode": "single_tile",
+    "region": "UK",
+    "num_tiles": 1,
+    "train_samples": 222,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E35N33"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E35N33\\regional_multitile_u_6ch",
+    "target_tile": "E35N33",
+    "dataset_mode": "regional_multitile",
+    "region": "UK",
+    "num_tiles": 6,
+    "train_samples": 1332,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E35N33",
+      "E35N32",
+      "E35N34",
+      "E34N33",
+      "E36N33",
+      "E34N32"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E34N38\\single_tile_u_6ch",
+    "target_tile": "E34N38",
+    "dataset_mode": "single_tile",
+    "region": "UK",
+    "num_tiles": 1,
+    "train_samples": 222,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E34N38"
+    ]
+  },
+  {
+    "output_root": "C:\\Users\\Jupyter\\Desktop\\TAES2026\\data\\processed\\external_phase1\\E34N38\\regional_multitile_u_6ch",
+    "target_tile": "E34N38",
+    "dataset_mode": "regional_multitile",
+    "region": "UK",
+    "num_tiles": 6,
+    "train_samples": 1332,
+    "val_samples": 11,
+    "test_samples": 12,
+    "tile_labels": [
+      "E34N38",
+      "E34N37",
+      "E34N39",
+      "E35N38",
+      "E33N38",
+      "E35N37"
+    ]
+  }
+]
